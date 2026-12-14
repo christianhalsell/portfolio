@@ -254,9 +254,16 @@ user-scalable=no"
     </div>
 
     <div class="wrap footer-wrap">
-      <footer>&copy;2025 Christian Halsell. All Rights Reserved</footer>
+      <footer>
+        &copy;<span id="currentYear"></span> Christian Halsell. All Rights
+        Reserved
+      </footer>
     </div>
 
+    <script>
+      document.getElementById('currentYear').textContent =
+        new Date().getFullYear();
+    </script>
     <script src="js/form.js"></script>
     <script src="js/custom.js"></script>
     <script src="js/navigation.js"></script>
