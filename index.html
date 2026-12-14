@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--[if lte IE 8]> <html class="no-js ie8" lang="">
 <![endif]-->
 <!--[if lte IE 9]> <html class="no-js ie9" lang="">
@@ -165,13 +165,29 @@ user-scalable=no"
       </div>
     </div>
 
-    <!-- <div class="wrap extra-wrap">
+    <div class="wrap extra-wrap">
       <div id="contactAnchor" class="contact-anchor"></div>
       <div class="section extra clearfix">
         <h2>Contact</h2>
 
         <div class="contact">
-          <form id="informationRequestForm" action="" method="post">
+          <form id="form" method="post">
+            <input
+              type="hidden"
+              name="access_key"
+              value="1d21c861-74cf-4bcc-9d3b-b6bb1813596f"
+            />
+            <input
+              type="hidden"
+              name="subject"
+              value="New Submission from Web3Forms"
+            />
+            <input
+              type="checkbox"
+              name="botcheck"
+              id=""
+              style="display: none"
+            />
             <fieldset>
               <label for="name">Name: </label>
               <input
@@ -191,27 +207,19 @@ user-scalable=no"
                 required
               />
 
-              <span class="message">
-                <textarea
-                  rows="5"
-                  cols="35"
-                  name="message"
-                  id="message"
-                ></textarea>
-              </span>
-
-              <label for="comments">Message: </label>
+              <label for="message">Message: </label>
               <textarea
                 rows="5"
                 cols="35"
-                name="comments"
-                id="comments"
+                name="message"
+                id="message"
                 placeholder="Comments"
                 required
               ></textarea>
 
-              <input name="submit" type="submit" class="submit" value="Send" />
+              <input type="submit" class="submit" value="Send" />
             </fieldset>
+            <div id="result" aria-live="polite"></div>
           </form>
         </div>
 
@@ -244,12 +252,13 @@ user-scalable=no"
           </div>
         </div>
       </div>
-    </div> -->
+    </div>
 
     <div class="wrap footer-wrap">
       <footer>&copy;2025 Christian Halsell. All Rights Reserved</footer>
     </div>
 
+    <script src="js/form.js"></script>
     <script src="js/custom.js"></script>
     <script src="js/navigation.js"></script>
     <script src="js/jquery.easing.1.3.js"></script>
