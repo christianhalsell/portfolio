@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <!--[if lte IE 8]> <html class="no-js ie8" lang="">
 <![endif]-->
 <!--[if lte IE 9]> <html class="no-js ie9" lang="">
@@ -42,7 +42,6 @@ user-scalable=no"
     <![endif]-->
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
-    <script src="js/jquery.validate.js"></script>
   </head>
 
   <body>
@@ -75,9 +74,9 @@ user-scalable=no"
                 <li>
                   <a href="#aboutAnchor">About</a>
                 </li>
-                <!-- <li>
+                <li>
                   <a href="#contactAnchor">Contact</a>
-                </li> -->
+                </li>
               </ul>
             </nav>
           </div>
@@ -90,13 +89,14 @@ user-scalable=no"
       <div class="section banner">
         <div class="banner-inner">
           <h1>
-            Web development<br />
-            by design
+            An engineer's discipline<br />
+            An artist's eye
           </h1>
           <hr />
           <h3>
-            I'm a front-end web developer who thinks like a designer in order to
-            create responsive, hand-coded sites using the latest technologies.
+            I'm a creative technologist who builds interactive 3D and expressive
+            front-ends for the web,<br />
+            with a background in console game art and engineering leadership.
           </h3>
         </div>
       </div>
@@ -106,24 +106,16 @@ user-scalable=no"
       <div id="portfolioAnchor" class="portfolio-anchor"></div>
       <div class="section portfolio clearfix">
         <div>
-          <a href="http://www.kbb.com" target="_blank">
-            <img src="images/port-kbb@2x.jpg" alt="Kelley Blue Book" />
-          </a>
+          <img src="images/port-kbb@2x.jpg" alt="Kelley Blue Book" />
         </div>
         <div>
-          <a href="http://www.herinteractive.com" target="_blank">
-            <img src="images/port-her@2x.jpg" alt="Her Interactive" />
-          </a>
+          <img src="images/port-her@2x.jpg" alt="Her Interactive" />
         </div>
         <div>
-          <a href="http://www.copc.com" target="_blank">
-            <img src="images/port-copc@2x.jpg" alt="COPC" />
-          </a>
+          <img src="images/port-copc@2x.jpg" alt="COPC" />
         </div>
         <div>
-          <a href="http://www.tradewin.net" target="_blank">
-            <img src="images/port-tradewin@2x.jpg" alt="Tradewin" />
-          </a>
+          <img src="images/port-tradewin@2x.jpg" alt="Tradewin" />
         </div>
         <div>
           <img src="images/port-sarndipity@2x.jpg" alt="Sar.n.dipity Sweets" />
@@ -141,9 +133,10 @@ user-scalable=no"
           <img src="images/port-bayview@2x.jpg" alt="Bayview Communities" />
         </div>
         <div>
-          <a href="http://www.conovernursingandrehab.com" target="_blank">
-            <img src="images/port-conover@2x.jpg" alt="" />
-          </a>
+          <img
+            src="images/port-conover@2x.jpg"
+            alt="Conover Nursing and Rehabilitation Center"
+          />
         </div>
       </div>
     </div>
@@ -153,25 +146,42 @@ user-scalable=no"
       <div class="section about">
         <h2>About</h2>
         <p>
-          With eighteen years professional experience in web and SPA development
-          I continue to find new ways to merge my love for technology and art.
-        </p>
-
-        <p>
-          Specialties: ES6/Javascript, React, Redux, Babel, Webpack, Node,
-          SASS/CSS3, HTML5, Scrum/Agile, GIT, WordPress, PHP, mySQL, Sketch,
-          Photoshop, Illustrator, Premiere and After Effects.
+          I started my career making 3D art for console games like ESPN NHL 2K5
+          and ESPN College Hoops, and I still think of the web the same way: as
+          something people should feel, not just use. Since then I've built
+          front-end products at Kelley Blue Book, Bethesda/ZeniMax and SAP, most
+          recently as technical lead on a customer-facing analytics dashboard.
+          I've led teams, shipped under real deadlines, and learned that the
+          best work comes from people who care how a thing looks and how it's
+          built. These days I'm bringing those two sides back together with
+          Three.js and WebGL.
         </p>
       </div>
     </div>
 
-    <!-- <div class="wrap extra-wrap">
+    <div class="wrap extra-wrap">
       <div id="contactAnchor" class="contact-anchor"></div>
       <div class="section extra clearfix">
         <h2>Contact</h2>
 
         <div class="contact">
-          <form id="informationRequestForm" action="" method="post">
+          <form id="form" method="post">
+            <input
+              type="hidden"
+              name="access_key"
+              value="1d21c861-74cf-4bcc-9d3b-b6bb1813596f"
+            />
+            <input
+              type="hidden"
+              name="subject"
+              value="New Submission from Web3Forms"
+            />
+            <input
+              type="checkbox"
+              name="botcheck"
+              id=""
+              style="display: none"
+            />
             <fieldset>
               <label for="name">Name: </label>
               <input
@@ -191,27 +201,19 @@ user-scalable=no"
                 required
               />
 
-              <span class="message">
-                <textarea
-                  rows="5"
-                  cols="35"
-                  name="message"
-                  id="message"
-                ></textarea>
-              </span>
-
-              <label for="comments">Message: </label>
+              <label for="message">Message: </label>
               <textarea
                 rows="5"
                 cols="35"
-                name="comments"
-                id="comments"
+                name="message"
+                id="message"
                 placeholder="Comments"
                 required
               ></textarea>
 
-              <input name="submit" type="submit" class="submit" value="Send" />
+              <input type="submit" class="submit" value="Send" />
             </fieldset>
+            <div id="result" aria-live="polite"></div>
           </form>
         </div>
 
@@ -231,7 +233,7 @@ user-scalable=no"
             </a>
           </div>
 
-          <div class="social-icon">
+          <!-- <div class="social-icon">
             <a href="http://aetherealdesigns.deviantart.com/" target="_blank">
               <img src="images/icon-deviantart@2x.png" alt="Deviant Art" />
             </a>
@@ -241,15 +243,23 @@ user-scalable=no"
             <a href="http://twitter.com/#!/aetherealdesign" target="_blank">
               <img src="images/icon-twitter@2x.png" alt="Twitter" />
             </a>
-          </div>
+          </div> -->
         </div>
       </div>
-    </div> -->
-
-    <div class="wrap footer-wrap">
-      <footer>&copy;2025 Christian Halsell. All Rights Reserved</footer>
     </div>
 
+    <div class="wrap footer-wrap">
+      <footer>
+        &copy;<span id="currentYear"></span> Christian Halsell. All Rights
+        Reserved
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById('currentYear').textContent =
+        new Date().getFullYear();
+    </script>
+    <script src="js/form.js"></script>
     <script src="js/custom.js"></script>
     <script src="js/navigation.js"></script>
     <script src="js/jquery.easing.1.3.js"></script>

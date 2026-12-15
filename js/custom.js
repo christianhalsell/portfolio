@@ -35,15 +35,6 @@ CH.customScripts = (function() {
 	    });
 	};
 
-	var disableForm = function() {
-		var $informationRequestForm = $('#informationRequestForm');
-
-		$informationRequestForm.submit(function(e) {
-			e.preventDefault();
-			alert("Send form is disabled");
-		});
-	};
-
 	var panelHeight = function() {
 		var $height = $(window).height();
 
@@ -74,7 +65,6 @@ CH.customScripts = (function() {
 		init: function() {
 			expandButton();
 			panelHeight();
-			//disableForm();
 			navigation();
 		}
 	}
